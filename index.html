@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>智护步氧 - 老年机能衰退预警系统</title>
+  <meta name="description" content="面向大学生创业大赛的多模态老年健康监测项目展示网页，适配 HBuilder X 直接运行。" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="bg-orb orb-1"></div>
+  <div class="bg-orb orb-2"></div>
+  <div class="bg-grid"></div>
+
+  <header class="site-header" id="top">
+    <div class="container nav-wrap">
+      <a class="brand" href="#top">
+        <span class="brand-logo">智</span>
+        <div>
+          <strong>智护步氧</strong>
+          <small>老年机能衰退预警系统</small>
+        </div>
+      </a>
+
+      <nav class="nav" id="navMenu">
+        <a href="#solution">项目方案</a>
+        <a href="#architecture">技术架构</a>
+        <a href="#innovation">创新亮点</a>
+        <a href="#reports">AI报告</a>
+        <a href="#roadmap">实施路径</a>
+      </nav>
+
+      <button class="menu-btn" id="menuBtn" aria-label="切换菜单">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero section">
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <span class="eyebrow">大学生创业大赛项目展示页</span>
+          <h1>面向老年人机能衰退预警的<br />多模态智能监测系统</h1>
+          <p class="hero-text">
+            以<strong>小腿环形束带</strong>为核心，结合<strong>心率/血氧模块</strong>与<strong>云端 AI 评估</strong>，
+            对老年人的步态、活动能力、下肢功能及心肺负荷进行联合分析，输出今日状态、月度趋势与异常断崖预警。
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#solution">查看项目亮点</a>
+            <a class="btn btn-secondary" href="#reports">查看界面演示</a>
+          </div>
+
+          <div class="hero-stats">
+            <div class="stat-card glass">
+              <span class="stat-value" data-target="4">0</span>
+              <span class="stat-label">核心监测维度</span>
+            </div>
+            <div class="stat-card glass">
+              <span class="stat-value" data-target="24">0</span>
+              <span class="stat-label">小时连续监测</span>
+            </div>
+            <div class="stat-card glass">
+              <span class="stat-value" data-target="3">0</span>
+              <span class="stat-label">阶段化产品路径</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal delay-1">
+          <div class="device-card glass">
+            <div class="device-top">
+              <span class="chip-status">LIVE</span>
+              <span class="chip-soft">云端同步中</span>
+            </div>
+
+            <div class="device-ring-wrap">
+              <div class="device-ring">
+                <div class="ring-core">腿部束带</div>
+              </div>
+              <div class="pulse pulse-a"></div>
+              <div class="pulse pulse-b"></div>
+            </div>
+
+            <div class="metric-grid">
+              <div class="metric-box">
+                <span>步态稳定</span>
+                <strong>87%</strong>
+              </div>
+              <div class="metric-box">
+                <span>血氧趋势</span>
+                <strong>96%</strong>
+              </div>
+              <div class="metric-box">
+                <span>活动耐受</span>
+                <strong>良好</strong>
+              </div>
+              <div class="metric-box warning">
+                <span>异常波动</span>
+                <strong>1 次提醒</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section problem">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="eyebrow">项目背景</span>
+          <h2>现有老年监测设备，往往只“看见数据”，却“看不懂机能变化”</h2>
+          <p>传统手环大多只能提供心率、血氧或步数的单项结果，难以识别老年人机能下降的早期信号。</p>
+        </div>
+
+        <div class="problem-grid">
+          <article class="info-card glass reveal">
+            <h3>监测碎片化</h3>
+            <p>单项指标缺少联动分析，无法形成完整的老年机能画像。</p>
+          </article>
+          <article class="info-card glass reveal delay-1">
+            <h3>预警滞后化</h3>
+            <p>步速下降、起立困难、活动后心率负荷增加等前兆常被忽视。</p>
+          </article>
+          <article class="info-card glass reveal delay-2">
+            <h3>家庭看不懂</h3>
+            <p>老人和子女往往缺少直观报告，无法及时感知长期衰退趋势。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="solution">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="eyebrow">项目方案</span>
+          <h2>一套设备 + 一套算法 + 一套可视化平台，形成完整闭环</h2>
+          <p>从传感器采集到 AI 管理评估，再到日/周/月/季度报告，构建真正可展示、可讲述、可落地的创业方案。</p>
+        </div>
+
+        <div class="solution-layout">
+          <div class="solution-left glass reveal">
+            <h3>核心模块</h3>
+            <ul class="feature-list">
+              <li><span></span>小腿环形束带：步态、活动量、下肢功能监测</li>
+              <li><span></span>心率/血氧模块：心肺负荷与氧合状态采集</li>
+              <li><span></span>云端 AI：趋势分析、风险识别、异常预警</li>
+              <li><span></span>双端展示：老人端简洁提示，子女端详细趋势</li>
+            </ul>
+          </div>
+
+          <div class="solution-right reveal delay-1">
+            <div class="mini-cards">
+              <div class="mini-card glass">
+                <strong>今日状态</strong>
+                <p>用多模态分数输出“良好 / 一般 / 需关注”</p>
+              </div>
+              <div class="mini-card glass">
+                <strong>月度趋势</strong>
+                <p>记录步速、活动量、低氧波动与恢复能力变化</p>
+              </div>
+              <div class="mini-card glass">
+                <strong>断崖预警</strong>
+                <p>对步态、活动、心肺指标的突然下滑进行提醒</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="architecture">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="eyebrow">技术架构</span>
+          <h2>多模态同频融合：从边缘采集到云端评估的完整技术链</h2>
+        </div>
+
+        <div class="architecture glass reveal">
+          <div class="arch-row">
+            <div class="arch-box">
+              <h3>01 设备端</h3>
+              <p>IMU 采集步态、活动状态、起立坐下动作；PPG 模块采集心率和血氧数据。</p>
+            </div>
+            <div class="arch-arrow">→</div>
+            <div class="arch-box">
+              <h3>02 同步处理</h3>
+              <p>统一时间戳、短窗口切片、信号滤波与特征提取，完成多源数据对齐。</p>
+            </div>
+            <div class="arch-arrow">→</div>
+            <div class="arch-box">
+              <h3>03 云端 AI</h3>
+              <p>规则引擎 + 趋势分析 + 异常检测，输出活动耐受、虚弱风险与断崖预警。</p>
+            </div>
+            <div class="arch-arrow">→</div>
+            <div class="arch-box">
+              <h3>04 可视化平台</h3>
+              <p>呈现日报、周报、月报、季度报告和家属端健康趋势总览。</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="tabs-panel reveal delay-1">
+          <div class="tab-buttons">
+            <button class="tab-btn active" data-tab="tab1">监测维度</button>
+            <button class="tab-btn" data-tab="tab2">AI 分析</button>
+            <button class="tab-btn" data-tab="tab3">应用场景</button>
+          </div>
+
+          <div class="tab-content active glass" id="tab1">
+            <div class="two-col">
+              <div>
+                <h3>四大监测维度</h3>
+                <p>步态、活动量、下肢功能、心率/血氧联动分析，不再只看单项数据。</p>
+              </div>
+              <ul class="plain-list">
+                <li>步数、步频、步速、步态稳定性</li>
+                <li>起立时间、坐站表现、下肢功能状态</li>
+                <li>静息与活动时心率反应</li>
+                <li>血氧趋势与恢复能力观察</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="tab-content glass" id="tab2">
+            <div class="two-col">
+              <div>
+                <h3>核心算法模块</h3>
+                <p>适合大学生创业比赛的 MVP 路径，兼顾可实现性与讲述性。</p>
+              </div>
+              <ul class="plain-list">
+                <li>PPG 滤波 + 比值比法估计血氧</li>
+                <li>IMU 峰值检测 + 统计特征提取</li>
+                <li>随机森林活动识别</li>
+                <li>规则引擎评分 + 个体基线异常检测</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="tab-content glass" id="tab3">
+            <div class="two-col">
+              <div>
+                <h3>目标落地场景</h3>
+                <p>围绕家庭养老、社区筛查和康复管理，构建低成本、可扩展的应用雏形。</p>
+              </div>
+              <ul class="plain-list">
+                <li>居家养老长期健康状态监测</li>
+                <li>社区老人虚弱风险筛查</li>
+                <li>术后与慢病康复过程跟踪</li>
+                <li>子女远程查看异常波动与长期变化</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section innovation" id="innovation">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="eyebrow">创新亮点</span>
+          <h2>不是做“另一个手环”，而是做“老年机能数字画像系统”</h2>
+        </div>
+
+        <div class="innovation-grid">
+          <article class="innovation-card glass reveal">
+            <span class="tag">01</span>
+            <h3>小腿束带方案</h3>
+            <p>更贴近步态与下肢功能监测场景，能更好捕捉老年人活动能力与起立表现。</p>
+          </article>
+          <article class="innovation-card glass reveal delay-1">
+            <span class="tag">02</span>
+            <h3>多模态同频分析</h3>
+            <p>将心率、血氧、步态与功能动作按时间对齐，评估活动耐受、心肺负荷与疲劳状态。</p>
+          </article>
+          <article class="innovation-card glass reveal delay-2">
+            <span class="tag">03</span>
+            <h3>断崖式下降预警</h3>
+            <p>聚焦短期异常波动，及时发现活动量大降、步速下降、低氧增多等高风险信号。</p>
+          </article>
+          <article class="innovation-card glass reveal delay-3">
+            <span class="tag">04</span>
+            <h3>比赛友好的 MVP 路径</h3>
+            <p>先做能跑的原型，再扩展平台、合作与产品化，路径清晰，适合大学生团队推进。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section reports" id="reports">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="eyebrow">AI 报告演示</span>
+          <h2>一个网页，既能给评委看系统逻辑，也能给用户看最终体验</h2>
+        </div>
+
+        <div class="reports-grid">
+          <div class="dashboard glass reveal">
+            <div class="dashboard-head">
+              <div>
+                <strong>今日状态面板</strong>
+                <p>老人端极简提示</p>
+              </div>
+              <span class="status-pill safe">状态良好</span>
+            </div>
+            <div class="bars">
+              <div class="bar-item">
+                <label>血氧稳定性</label>
+                <div class="bar"><span style="width: 92%"></span></div>
+              </div>
+              <div class="bar-item">
+                <label>步态平稳度</label>
+                <div class="bar"><span style="width: 84%"></span></div>
+              </div>
+              <div class="bar-item">
+                <label>活动耐受性</label>
+                <div class="bar"><span style="width: 79%"></span></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="timeline-card glass reveal delay-1">
+            <h3>月度趋势</h3>
+            <div class="chart-line">
+              <span></span><span></span><span></span><span></span><span></span><span></span>
+            </div>
+            <div class="chart-labels">
+              <span>第1周</span>
+              <span>第2周</span>
+              <span>第3周</span>
+              <span>第4周</span>
+            </div>
+            <p>近 30 天整体稳定，第三周出现轻微活动下降，第四周已恢复。</p>
+          </div>
+
+          <div class="alert-card glass reveal delay-2">
+            <h3>异常提醒样例</h3>
+            <div class="alert-item">
+              <span class="dot"></span>
+              <p>步速较个人基线下降 22%</p>
+            </div>
+            <div class="alert-item">
+              <span class="dot"></span>
+              <p>活动后心率恢复时间延长</p>
+            </div>
+            <div class="alert-item">
+              <span class="dot"></span>
+              <p>建议关注本周下肢功能变化</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="roadmap">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="eyebrow">实施路径</span>
+          <h2>适合大学生团队的三阶段推进路线</h2>
+        </div>
+
+        <div class="roadmap">
+          <div class="roadmap-item glass reveal">
+            <span class="phase">阶段 1</span>
+            <h3>MVP 原型</h3>
+            <p>完成硬件采集、基础算法和网页展示闭环，重点演示核心价值。</p>
+          </div>
+          <div class="roadmap-item glass reveal delay-1">
+            <span class="phase">阶段 2</span>
+            <h3>评估平台</h3>
+            <p>加入活动耐受、虚弱风险、跌倒风险和子女端可视化功能。</p>
+          </div>
+          <div class="roadmap-item glass reveal delay-2">
+            <span class="phase">阶段 3</span>
+            <h3>产品化拓展</h3>
+            <p>推动社区合作、样本积累、知识产权申请与后续转化。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section cta">
+      <div class="container">
+        <div class="cta-card glass reveal">
+          <div>
+            <span class="eyebrow">项目总结</span>
+            <h2>让评委一眼看懂：这不是概念，而是有清晰路径的创业原型</h2>
+            <p>页面已适配 HBuilder X 直接运行，可继续扩展为报名展示页、路演官网或项目答辩 Demo。</p>
+          </div>
+          <a class="btn btn-primary" href="#top">返回顶部</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-wrap">
+      <p>© 2026 智护步氧 · 多模态老年健康监测项目展示页</p>
+      <p>适配 HBuilder X / 浏览器直接运行</p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
